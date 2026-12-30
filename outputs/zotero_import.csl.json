@@ -1,0 +1,234 @@
+[
+ {
+  "id": "wheeler2026gpr35",
+  "type": "article-journal",
+  "title": "Metabolic sensor Gpr35 links dietary lipids to itch mediating neural circuits",
+  "container-title": "Communications Biology",
+  "volume": "9",
+  "issue": "1",
+  "page": "1393",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     29
+    ]
+   ]
+  },
+  "DOI": "10.1038/s42003-026-11087-x",
+  "PMID": "42957844",
+  "PMCID": "PMC13720025",
+  "author": [
+   {
+    "family": "Wheeler",
+    "given": "Joshua J"
+   },
+   {
+    "family": "Lyfenko",
+    "given": "Alla"
+   },
+   {
+    "family": "Zurek",
+    "given": "Nesia A"
+   },
+   {
+    "family": "Song",
+    "given": "Keaton"
+   },
+   {
+    "family": "Wangzhou",
+    "given": "Andy"
+   },
+   {
+    "family": "Kim",
+    "given": "Brian S"
+   },
+   {
+    "family": "Alles",
+    "given": "Sascha R A"
+   },
+   {
+    "family": "Mishra",
+    "given": "Santosh K"
+   }
+  ],
+  "note": "検証2026-12-30: 撤回・訂正なし。食餌介入実験なし。先行報告と薬理の向きが逆。"
+ },
+ {
+  "id": "ramsden2017la",
+  "type": "article-journal",
+  "title": "A systems approach for discovering linoleic acid derivatives that potentially mediate pain and itch",
+  "container-title": "Science Signaling",
+  "volume": "10",
+  "issue": "493",
+  "page": "eaal5241",
+  "issued": {
+   "date-parts": [
+    [
+     2017
+    ]
+   ]
+  },
+  "DOI": "10.1126/scisignal.aal5241",
+  "PMID": "28831021"
+ },
+ {
+  "id": "kim2023pamoic",
+  "type": "article-journal",
+  "title": "Pamoic acid-induced peripheral GPR35 activation improves pruritus and dermatitis",
+  "container-title": "British Journal of Pharmacology",
+  "volume": "180",
+  "issue": "23",
+  "page": "3059-3070",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1111/bph.16201",
+  "PMID": "37501600"
+ },
+ {
+  "id": "gupta2025gpr35",
+  "type": "article-journal",
+  "title": "GPR35 agonists inhibit TRPA1-mediated colonic nociception through suppression of substance P release",
+  "container-title": "Pain",
+  "volume": "166",
+  "issue": "3",
+  "page": "596-613",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1097/j.pain.0000000000003399",
+  "PMID": "39382322"
+ },
+ {
+  "id": "theys2026nav19",
+  "type": "article-journal",
+  "title": "GPR35 modulates NaV1.9 gating and sensory neuron excitability",
+  "container-title": "British Journal of Pharmacology",
+  "volume": "183",
+  "issue": "17",
+  "page": "5336-5354",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1111/bph.70529",
+  "PMID": "42252261"
+ },
+ {
+  "id": "zhao2010pamoic",
+  "type": "article-journal",
+  "title": "Targeting of the orphan receptor GPR35 by pamoic acid",
+  "container-title": "Molecular Pharmacology",
+  "volume": "78",
+  "issue": "4",
+  "page": "560-568",
+  "issued": {
+   "date-parts": [
+    [
+     2010
+    ]
+   ]
+  },
+  "DOI": "10.1124/mol.110.066746",
+  "PMID": "20826425"
+ },
+ {
+  "id": "cosi2011gpr35",
+  "type": "article-journal",
+  "title": "GPR35 activation and inflammatory pain: kynurenic acid and zaprinast",
+  "container-title": "Neuropharmacology",
+  "volume": "60",
+  "issue": "7-8",
+  "page": "1227-1231",
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.neuropharm.2010.11.014",
+  "PMID": "21110987"
+ },
+ {
+  "id": "zhao2026dantrolene",
+  "type": "article-journal",
+  "title": "Probe and Assay Dependent Pharmacology of Dantrolene Analogues at the GPR35",
+  "container-title": "ACS Medicinal Chemistry Letters",
+  "volume": "17",
+  "issue": "7",
+  "page": "1524-1530",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1021/acsmedchemlett.6c00056",
+  "PMID": "42445037"
+ },
+ {
+  "id": "deng2026gpr35review",
+  "type": "article-journal",
+  "title": "Immunopharmacology of GPR35: Context-driven signaling and functional plasticity in host defense",
+  "container-title": "Biochemical Pharmacology",
+  "volume": "251",
+  "page": "118156",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.bcp.2026.118156",
+  "PMID": "42269986"
+ },
+ {
+  "id": "wheeler2023la",
+  "type": "article-journal",
+  "title": "Endogenous Derivatives of Linoleic Acid and their Stable Analogs Are Potential Pain Mediators",
+  "container-title": "JID Innovations",
+  "volume": "3",
+  "issue": "2",
+  "page": "100177",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.xjidi.2022.100177",
+  "PMID": "36876220"
+ },
+ {
+  "id": "skinla2026",
+  "type": "article-journal",
+  "title": "Skin Metabolism of Linoleic Acid: Enzymatic Pathways and Roles in Skin Homeostasis",
+  "container-title": "Experimental Dermatology",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1111/exd.70229",
+  "PMID": "41725035"
+ }
+]

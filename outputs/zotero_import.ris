@@ -1,0 +1,212 @@
+TY  - JOUR
+TI  - Metabolic sensor Gpr35 links dietary lipids to itch mediating neural circuits
+AU  - Wheeler, Joshua J
+AU  - Lyfenko, Alla
+AU  - Zurek, Nesia A
+AU  - Song, Keaton
+AU  - Wangzhou, Andy
+AU  - Bontala, Sruti
+AU  - Deep, Ojasvi
+AU  - Casey, Jacob
+AU  - Kubofcik, Ramsey
+AU  - Schaffer, Daniel L
+AU  - Melhem, Hassan
+AU  - Keyes, Gregory S
+AU  - Davis, John M
+AU  - Niess, Jan Hendrik
+AU  - Price, Theodore J
+AU  - Ramsden, Christopher E
+AU  - Kim, Brian S
+AU  - Alles, Sascha R A
+AU  - Mishra, Santosh K
+T2  - Communications Biology
+PY  - 2026
+DA  - 2026/10/29
+VL  - 9
+IS  - 1
+SP  - 1393
+DO  - 10.1038/s42003-026-11087-x
+AN  - 42957844
+C2  - PMC13720025
+UR  - https://doi.org/10.1038/s42003-026-11087-x
+LA  - eng
+KW  - GPR35
+KW  - EKODE
+KW  - linoleic acid
+KW  - pruritus
+KW  - psoriasis
+KW  - sensory neurons
+KW  - 検証済み2026-12-30
+KW  - 批評対象
+N1  - 検証（2026-12-30）: PMID/DOI一致、撤回・erratum・懸念表明なし。批判点: (1) 題名は dietary lipids だが食餌介入実験なし。(2) 先行報告（PMID 37501600, 39382322 等）は GPR35 作動薬で痒み・痛みが改善と逆向き。(3) cKO で Il17a/Il23a mRNA はむしろ増加（著者も paradoxical と記載）。(4) 各群 N=6-8、ヒトDRG FISH は N=2、参照ヒトDRGアトラスは査読前プレプリント。(5) 考察の「GPR35変異と乾癬のGWAS」は PubMed で乾癬特異的報告を確認できず要検証。
+ER  -
+
+TY  - JOUR
+TI  - A systems approach for discovering linoleic acid derivatives that potentially mediate pain and itch
+AU  - Ramsden, Christopher E
+AU  - Domenichiello, Anthony F
+AU  - Yuan, Zhi-Xin
+AU  - Sapio, Matthew R
+AU  - Keyes, Gregory S
+T2  - Science Signaling
+PY  - 2017
+VL  - 10
+IS  - 493
+SP  - eaal5241
+DO  - 10.1126/scisignal.aal5241
+AN  - 28831021
+C2  - PMC5805383
+KW  - EKODE
+KW  - 根拠の原典
+N1  - 本論文が「乾癬病変でEKODEが高値」の根拠とする原典。抄録に "Human psoriatic skin had 30-fold higher 9-keto-12,13-trans-epoxy-(10E)-octadecenoate compared to control skin" と明記。原文で確認済み。
+ER  -
+
+TY  - JOUR
+TI  - Pamoic acid-induced peripheral GPR35 activation improves pruritus and dermatitis
+AU  - Kim, C
+AU  - Kim, Y
+AU  - Lim, J Y
+T2  - British Journal of Pharmacology
+PY  - 2023
+VL  - 180
+IS  - 23
+SP  - 3059
+EP  - 3070
+DO  - 10.1111/bph.16201
+AN  - 37501600
+KW  - GPR35
+KW  - 反証候補
+N1  - 本論文と逆向き: GPR35 の「活性化」が乾癬モデルを含む痒み・皮膚炎を改善すると報告。
+ER  -
+
+TY  - JOUR
+TI  - GPR35 agonists inhibit TRPA1-mediated colonic nociception through suppression of substance P release
+AU  - Gupta, Rohit A
+AU  - Higham, James P
+AU  - Pearce, Abigail
+T2  - Pain
+PY  - 2025
+VL  - 166
+IS  - 3
+SP  - 596
+EP  - 613
+DO  - 10.1097/j.pain.0000000000003399
+AN  - 39382322
+KW  - GPR35
+KW  - 反証候補
+N1  - GPR35 作動薬が TRPA1 性侵害受容を抑制。Gi/o 共役の鎮痛方向。
+ER  -
+
+TY  - JOUR
+TI  - GPR35 modulates NaV1.9 gating and sensory neuron excitability
+AU  - Theys, M
+AU  - Van Cruyssen, J
+AU  - Salvatierra, J
+T2  - British Journal of Pharmacology
+PY  - 2026
+VL  - 183
+IS  - 17
+SP  - 5336
+EP  - 5354
+DO  - 10.1111/bph.70529
+AN  - 42252261
+KW  - GPR35
+KW  - NaV1.9
+N1  - 本論文が Gq 偏向仮説の傍証として引用。GPR35 活性化が NaV1.9 電流を増強＝興奮性を上げる方向も示す。
+ER  -
+
+TY  - JOUR
+TI  - Targeting of the orphan receptor GPR35 by pamoic acid: a potent activator of extracellular signal-regulated kinase and beta-arrestin2 with antinociceptive activity
+AU  - Zhao, Pingwei
+AU  - Sharir, Haleli
+AU  - Kapur, Ankur
+T2  - Molecular Pharmacology
+PY  - 2010
+VL  - 78
+IS  - 4
+SP  - 560
+EP  - 568
+DO  - 10.1124/mol.110.066746
+AN  - 20826425
+KW  - GPR35
+KW  - 反証候補
+ER  -
+
+TY  - JOUR
+TI  - G-protein coupled receptor 35 (GPR35) activation and inflammatory pain: Studies on the antinociceptive effects of kynurenic acid and zaprinast
+AU  - Cosi, Cristina
+AU  - Mannaioni, Guido
+AU  - Cozzi, Andrea
+T2  - Neuropharmacology
+PY  - 2011
+VL  - 60
+IS  - 7-8
+SP  - 1227
+EP  - 1231
+DO  - 10.1016/j.neuropharm.2010.11.014
+AN  - 21110987
+KW  - GPR35
+KW  - 反証候補
+ER  -
+
+TY  - JOUR
+TI  - Probe and Assay Dependent Pharmacology of Dantrolene Analogues at the GPR35
+AU  - Zhao, Y
+AU  - Cui, J
+AU  - Wen, H
+T2  - ACS Medicinal Chemistry Letters
+PY  - 2026
+VL  - 17
+IS  - 7
+SP  - 1524
+EP  - 1530
+DO  - 10.1021/acsmedchemlett.6c00056
+AN  - 42445037
+KW  - GPR35
+KW  - 方法論的留意
+N1  - GPR35 の薬理はプローブ・アッセイ依存。拮抗薬 CID2745687 一剤での結論づけに注意。
+ER  -
+
+TY  - JOUR
+TI  - Immunopharmacology of GPR35: Context-driven signaling and functional plasticity in host defense
+AU  - Deng, H
+AU  - Lu, D
+AU  - Wang, Q
+T2  - Biochemical Pharmacology
+PY  - 2026
+VL  - 251
+IS  - Pt 2
+SP  - 118156
+DO  - 10.1016/j.bcp.2026.118156
+AN  - 42269986
+KW  - GPR35
+KW  - 総説
+N1  - GPR35 は文脈依存的に機能が変わる「多重センサー」とする総説。作動／拮抗の二分法を超えた偏向シグナル戦略を提言。
+ER  -
+
+TY  - JOUR
+TI  - Endogenous Derivatives of Linoleic Acid and their Stable Analogs Are Potential Pain Mediators
+AU  - Wheeler, Joshua J
+AU  - Domenichiello, Anthony F
+AU  - Jensen, Jacob R
+T2  - JID Innovations
+PY  - 2023
+VL  - 3
+IS  - 2
+SP  - 100177
+DO  - 10.1016/j.xjidi.2022.100177
+AN  - 36876220
+KW  - linoleic acid
+KW  - 同一グループ先行研究
+ER  -
+
+TY  - JOUR
+TI  - Skin Metabolism of Linoleic Acid: Enzymatic Pathways and Roles in Skin Homeostasis
+T2  - Experimental Dermatology
+PY  - 2026
+DO  - 10.1111/exd.70229
+AN  - 41725035
+KW  - linoleic acid
+KW  - 総説
+N1  - 皮膚におけるリノール酸代謝の総説（2026）。背景知識の補強用。
+ER  -
